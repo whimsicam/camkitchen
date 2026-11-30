@@ -37,6 +37,15 @@
    "alimento": "lasagne",
    "g": 500,
    "pasto": "pranzo"
+  },
+  {
+   "id": "mx395zugujkr",
+   "t": "2026-11-30T13:37:02+01:00",
+   "tipo": "extra",
+   "alimento": "sashimi-salmone",
+   "pz": 5,
+   "pasto": "pranzo",
+   "solito": "m-sashimi"
   }
  ],
  "rimossi": []
