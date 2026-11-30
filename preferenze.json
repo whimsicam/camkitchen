@@ -114,6 +114,37 @@
    "traccia_dispensa": false,
    "utente": true,
    "pezzo": "cubetti"
+  },
+  "pasta": {
+   "id": "pasta",
+   "nome": "Pasta di semola (casarecce)",
+   "marca": "—",
+   "categoria": "dispensa",
+   "unita": "g",
+   "per100": {
+    "kcal": 359,
+    "prot": 13,
+    "carb": 72,
+    "grassi": 1.5,
+    "fibre": 3,
+    "sale": 0
+   },
+   "confezione": {
+    "nome": "pacco",
+    "g": 500
+   },
+   "alias": [
+    "pasta",
+    "casarecce",
+    "penne",
+    "fusilli"
+   ],
+   "frutta_verdura": false,
+   "fresco_giorni": null,
+   "fonte": "media",
+   "porzione_g": 180,
+   "utente": true,
+   "ritocco": true
   }
  },
  "piatti": {
