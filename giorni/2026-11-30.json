@@ -71,15 +71,6 @@
    "solito": "m-sashimi"
   },
   {
-   "id": "mx3s0vzb388w",
-   "t": "2026-11-30T22:24:56+01:00",
-   "tipo": "extra",
-   "alimento": "olio-evo",
-   "g": 100,
-   "porz": "normale",
-   "pasto": "cena"
-  },
-  {
    "id": "mx3s0xysw56q",
    "t": "2026-11-30T22:24:58+01:00",
    "tipo": "extra",
@@ -124,5 +115,7 @@
    "pasto": "cena"
   }
  ],
- "rimossi": []
+ "rimossi": [
+  "mx3s0vzb388w"
+ ]
 }
