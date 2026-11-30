@@ -2,10 +2,7 @@
  "data": "2026-11-29",
  "giornata": {
   "colazione": "fatto",
-  "frutta": "fatto",
-  "merenda": {
-   "voci": []
-  }
+  "frutta": "fatto"
  },
  "pranzo": null,
  "eventi": [
