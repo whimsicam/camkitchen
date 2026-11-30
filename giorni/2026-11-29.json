@@ -33,6 +33,25 @@
    "g": 125,
    "porz": "normale",
    "pasto": "pranzo"
+  },
+  {
+   "id": "mx34p2c646it",
+   "t": "2026-11-30T11:31:53+01:00",
+   "tipo": "extra",
+   "alimento": "pasta",
+   "g": 180,
+   "porz": "normale",
+   "pasto": "cena",
+   "solito": "c-pesto"
+  },
+  {
+   "id": "mx34p2c6i5ci",
+   "t": "2026-11-30T11:31:53+01:00",
+   "tipo": "extra",
+   "alimento": "pesto-verde-mutti",
+   "g": 90,
+   "pasto": "cena",
+   "solito": "c-pesto"
   }
  ],
  "rimossi": []
