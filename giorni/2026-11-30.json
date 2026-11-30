@@ -78,6 +78,15 @@
    "g": 100,
    "porz": "normale",
    "pasto": "cena"
+  },
+  {
+   "id": "mx3s0xysw56q",
+   "t": "2026-11-30T22:24:58+01:00",
+   "tipo": "extra",
+   "alimento": "uova",
+   "pz": 1,
+   "pasto": "cena",
+   "solito": "c-uova"
   }
  ],
  "rimossi": []
