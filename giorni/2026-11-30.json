@@ -69,6 +69,15 @@
    "pz": 5,
    "pasto": "pranzo",
    "solito": "m-sashimi"
+  },
+  {
+   "id": "mx3s0vzb388w",
+   "t": "2026-11-30T22:24:56+01:00",
+   "tipo": "extra",
+   "alimento": "olio-evo",
+   "g": 100,
+   "porz": "normale",
+   "pasto": "cena"
   }
  ],
  "rimossi": []
