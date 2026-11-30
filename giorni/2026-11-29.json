@@ -24,6 +24,15 @@
    "u": "cucchiaio",
    "pasto": "pranzo",
    "solito": "c-bresaola"
+  },
+  {
+   "id": "mx34ok4ewajc",
+   "t": "2026-11-30T11:31:30+01:00",
+   "tipo": "extra",
+   "alimento": "mozzarella",
+   "g": 125,
+   "porz": "normale",
+   "pasto": "pranzo"
   }
  ],
  "rimossi": []
