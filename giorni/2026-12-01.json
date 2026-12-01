@@ -54,6 +54,35 @@
    "alimento": "riso-basmati-vaschetta",
    "g": 307,
    "pasto": "pranzo"
+  },
+  {
+   "id": "mx58urm7sfxk",
+   "t": "2026-12-01T23:03:50+01:00",
+   "tipo": "extra",
+   "alimento": "pasta",
+   "g": 180,
+   "porz": "normale",
+   "pasto": "cena",
+   "solito": "c-pomodoro"
+  },
+  {
+   "id": "mx58urm70uwy",
+   "t": "2026-12-01T23:03:50+01:00",
+   "tipo": "extra",
+   "alimento": "passata",
+   "g": 150,
+   "pasto": "cena",
+   "solito": "c-pomodoro"
+  },
+  {
+   "id": "mx58urm7ltkk",
+   "t": "2026-12-01T23:03:50+01:00",
+   "tipo": "extra",
+   "alimento": "olio-evo",
+   "n": 2,
+   "u": "cucchiaio",
+   "pasto": "cena",
+   "solito": "c-pomodoro"
   }
  ],
  "rimossi": []
