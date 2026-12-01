@@ -35,6 +35,18 @@
      "u": "vaschetta"
     }
    ]
+  },
+  "frutta": {
+   "voci": [
+    {
+     "alimento": "banana",
+     "pz": 1
+    },
+    {
+     "alimento": "mirtilli",
+     "g": 80
+    }
+   ]
   }
  },
  "pranzo": null,
@@ -91,6 +103,15 @@
    "pz": 1,
    "pasto": "cena",
    "solito": "c-tonno"
+  },
+  {
+   "id": "mx58vd4ko3t6",
+   "t": "2026-12-01T23:04:18+01:00",
+   "tipo": "extra",
+   "alimento": "philadelphia-light",
+   "pz": 1,
+   "pasto": "cena",
+   "solito": "c-philadelphia"
   }
  ],
  "rimossi": []
