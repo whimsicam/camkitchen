@@ -82,6 +82,15 @@
    "u": "cucchiaio",
    "pasto": "cena",
    "solito": "c-pomodoro"
+  },
+  {
+   "id": "mx58vbry7q0t",
+   "t": "2026-12-01T23:04:16+01:00",
+   "tipo": "extra",
+   "alimento": "tonno-naturale",
+   "pz": 1,
+   "pasto": "cena",
+   "solito": "c-tonno"
   }
  ],
  "rimossi": []
