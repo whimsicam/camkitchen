@@ -37,6 +37,15 @@
    "alimento": "pollo-curry",
    "g": 258,
    "pasto": "pranzo"
+  },
+  {
+   "id": "mx4pv7zy91ov",
+   "t": "2026-12-01T14:12:19+01:00",
+   "tipo": "extra",
+   "alimento": "riso-basmati-vaschetta",
+   "g": 307,
+   "porz": "normale",
+   "pasto": "pranzo"
   }
  ],
  "rimossi": []
