@@ -65,6 +65,14 @@
    "pz": 5,
    "pasto": "pranzo",
    "solito": "m-sashimi"
+  },
+  {
+   "id": "mx6nsu7dd0v3",
+   "t": "2026-12-02T22:50:00+01:00",
+   "tipo": "pasto",
+   "ricetta": "toast-salmone",
+   "porzione": 1,
+   "pasto": "cena"
   }
  ],
  "rimossi": []
