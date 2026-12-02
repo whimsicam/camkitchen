@@ -38,6 +38,16 @@
   }
  },
  "pranzo": null,
- "eventi": [],
+ "eventi": [
+  {
+   "id": "mx6341b7eves",
+   "t": "2026-12-02T13:10:51+01:00",
+   "tipo": "extra",
+   "alimento": "u-pasta-zafferano-gamberi-e-asparagi",
+   "g": 255,
+   "pasto": "pranzo",
+   "solito": "m-zafferano"
+  }
+ ],
  "rimossi": []
 }
