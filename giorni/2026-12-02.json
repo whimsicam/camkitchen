@@ -47,6 +47,15 @@
    "g": 270,
    "pasto": "pranzo",
    "solito": "m-zafferano"
+  },
+  {
+   "id": "mx634fla8e5t",
+   "t": "2026-12-02T13:11:09+01:00",
+   "tipo": "extra",
+   "alimento": "sashimi-salmone",
+   "pz": 5,
+   "pasto": "pranzo",
+   "solito": "m-sashimi"
   }
  ],
  "rimossi": []
