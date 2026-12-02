@@ -73,6 +73,15 @@
    "ricetta": "toast-salmone",
    "porzione": 1,
    "pasto": "cena"
+  },
+  {
+   "id": "mx6nsz689edh",
+   "t": "2026-12-02T22:50:07+01:00",
+   "tipo": "extra",
+   "alimento": "uova",
+   "pz": 2,
+   "pasto": "cena",
+   "solito": "c-uova"
   }
  ],
  "rimossi": []
