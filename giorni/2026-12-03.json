@@ -35,6 +35,20 @@
      "u": "mandorla"
     }
    ]
+  },
+  "merenda": {
+   "voci": [
+    {
+     "alimento": "grana-cubetti",
+     "n": 3,
+     "u": "cubetto"
+    },
+    {
+     "alimento": "mandorle",
+     "n": 7,
+     "u": "mandorla"
+    }
+   ]
   }
  },
  "pranzo": null,
