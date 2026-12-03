@@ -78,17 +78,9 @@
    "g": 150,
    "pasto": "cena",
    "solito": "c-pomodoro"
-  },
-  {
-   "id": "mx858cjw9q7h",
-   "t": "2026-12-03T23:45:44+01:00",
-   "tipo": "extra",
-   "alimento": "olio-evo",
-   "n": 2,
-   "u": "cucchiaio",
-   "pasto": "cena",
-   "solito": "c-pomodoro"
   }
  ],
- "rimossi": []
+ "rimossi": [
+  "mx858cjw9q7h"
+ ]
 }
