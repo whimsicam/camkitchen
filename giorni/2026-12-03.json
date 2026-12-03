@@ -42,12 +42,10 @@
   {
    "id": "mx7juegjuh1n",
    "t": "2026-12-03T13:47:01+01:00",
-   "tipo": "fuori",
+   "tipo": "extra",
    "pasto": "pranzo",
-   "nome": "piadina",
-   "kcal": null,
-   "prot": null,
-   "pendente": true
+   "alimento": "u-piadina-montagna",
+   "g": 590
   }
  ],
  "rimossi": []

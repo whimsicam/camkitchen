@@ -145,6 +145,29 @@
    "porzione_g": 180,
    "utente": true,
    "ritocco": true
+  },
+  "u-piadina-montagna": {
+   "id": "u-piadina-montagna",
+   "nome": "piadina La Montagna (La Piadineria)",
+   "marca": "La Piadineria",
+   "categoria": "aggiunti",
+   "unita": "g",
+   "per100": {
+    "kcal": 285,
+    "prot": 13,
+    "carb": 0,
+    "grassi": 0,
+    "fibre": 0
+   },
+   "confezione": null,
+   "alias": [
+    "piadina",
+    "montagna",
+    "piadineria"
+   ],
+   "traccia_dispensa": false,
+   "utente": true,
+   "porzione_g": 295
   }
  },
  "piatti": {
