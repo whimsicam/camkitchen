@@ -49,6 +49,14 @@
      "u": "mandorla"
     }
    ]
+  },
+  "frutta": {
+   "voci": [
+    {
+     "alimento": "mirtilli",
+     "g": 85
+    }
+   ]
   }
  },
  "pranzo": null,
@@ -69,18 +77,10 @@
    "g": 194,
    "pasto": "cena",
    "solito": "c-pomodoro"
-  },
-  {
-   "id": "mx858cjwixdx",
-   "t": "2026-12-03T23:45:44+01:00",
-   "tipo": "extra",
-   "alimento": "passata",
-   "g": 150,
-   "pasto": "cena",
-   "solito": "c-pomodoro"
   }
  ],
  "rimossi": [
-  "mx858cjw9q7h"
+  "mx858cjw9q7h",
+  "mx858cjwixdx"
  ]
 }
