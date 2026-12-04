@@ -231,8 +231,8 @@ function editor(x) {
   const e = giorno(sel()).eventi.find(z => z.id === x.id); if (!e) return '';
   let campi = '', scala = '';
   if (x.k === 'cibo') {
-    const a = S.A[e.alimento], q = e.pz != null ? e.pz : Math.round(grammi(e)), k = Math.round(x.kcal), p = Math.round(x.prot);
-    campi = (e.pz != null ? campo('ed-pz', (a && a.pezzo) || 'pezzi', q) : campo('ed-g', a && a.unita === 'ml' ? 'ml' : 'grammi', q)) + campo('ed-k', 'kcal', k) + campo('ed-p', 'proteine g', p);
+    const a = S.A[e.alimento], q = e.n != null && e.u ? e.n : e.pz != null ? e.pz : Math.round(grammi(e)), k = Math.round(x.kcal), p = Math.round(x.prot);
+    campi = (e.n != null && e.u ? campo('ed-n', misuraTesto(2, e.u).replace(/^\S+ /, ''), e.n) : e.pz != null ? campo('ed-pz', (a && a.pezzo) || 'pezzi', q) : campo('ed-g', a && a.unita === 'ml' ? 'ml' : 'grammi', q)) + campo('ed-k', 'kcal', k) + campo('ed-p', 'proteine g', p);
     if (q) scala = ` data-q="${q}" data-k="${k}" data-p="${p}"`;
   } else if (x.k === 'stima') { campi = campo('ed-g', 'grammi', e.g) + campo('ed-k', 'kcal', e.kcal) + campo('ed-p', 'proteine g', e.prot); if (e.g && e.kcal != null) scala = ` data-q="${e.g}" data-k="${e.kcal}" data-p="${e.prot || 0}"`; }
   else if (x.k === 'ricetta') campi = campo('ed-por', 'porzioni', e.porzione || 1);
@@ -245,6 +245,8 @@ function rigaPiatto(x) {
   if (x.k === 'cibo') {
     const a = S.A[x.e.alimento];
     if (x.e.pz != null) mezzo = `<span class="ost"><button data-act="o-pz" data-id="${x.id}" data-n="-1" aria-label="Meno">−</button><b class="num">${fmt(x.e.pz, x.e.pz % 1 ? 1 : 0)}</b><button data-act="o-pz" data-id="${x.id}" data-n="1" aria-label="Più">+</button></span>`;
+    else if (x.e.n != null && x.e.u) { const um = a && a.misure ? Object.keys(a.misure) : [], cambia = um.length > 1;
+      mezzo = `<span class="ost"><button data-act="o-n" data-id="${x.id}" data-n="-1" aria-label="Meno">−</button><b class="num">${fmt(x.e.n, x.e.n % 1 ? 1 : 0)}</b><button data-act="o-n" data-id="${x.id}" data-n="1" aria-label="Più">+</button>${cambia ? `<button class="ou" data-act="o-u" data-id="${x.id}" aria-label="Cambia misura">${esc(misuraTesto(x.e.n, x.e.u).replace(/^\S+ /, ''))}</button>` : `<small>${esc(misuraTesto(x.e.n, x.e.u).replace(/^\S+ /, ''))}</small>`}</span>`; }
     else if (a && x.e.porz) mezzo = `<span class="oseg">${Object.keys(FATT).map(p => `<button class="${x.e.porz === p ? 'on' : ''}" data-act="o-porz" data-id="${x.id}" data-v="${p}">${p}</button>`).join('')}</span>`;
     else mezzo = `<small class="num">${esc(quantitaTesto(x.e))}</small>`;
   } else if (x.pendente) mezzo = `<button class="pill sm" data-act="o-stima" data-id="${x.id}">inserisci</button>`;
@@ -256,7 +258,9 @@ const conPasto = (e, q) => (q === 'altro' ? (e.tipo === 'extra' ? e : { ...e, pa
 function aggiungi(e) { const q = P.q; modifica(g => { g.eventi.push({ id: uid(), t: nowISO(), ...conPasto(e, q) }); }); }
 function nuovoCibo(id) {
   const a = S.A[id];
-  return aPezzi(a) ? { tipo: 'extra', alimento: id, pz: 1 } : { tipo: 'extra', alimento: id, g: a.porzione_g || 100, porz: 'normale' };
+  if (aPezzi(a)) return { tipo: 'extra', alimento: id, pz: 1 };
+  if (a.misure && !a.porzione_g) return { tipo: 'extra', alimento: id, n: 1, u: Object.keys(a.misure)[0] };
+  return { tipo: 'extra', alimento: id, g: a.porzione_g || 100, porz: 'normale' };
 }
 const daVoce = v => (v.ricetta ? { tipo: 'pasto', ricetta: v.ricetta, porzione: v.porzione || 1 } : daSolito(v));
 const daSolito = v => (v.alimento ? { tipo: 'extra', alimento: v.alimento, ...(v.g != null ? { g: v.g } : v.pz != null ? { pz: v.pz } : { n: v.n, u: v.u }), ...(v.porz ? { porz: v.porz } : {}) } : { tipo: 'fuori', nome: v.nome, kcal: v.kcal, prot: v.prot, ...(v.g ? { g: v.g } : {}) });
@@ -363,6 +367,7 @@ export function azioneOggi(act, el) {
       let msg = '';
       modifica(g => { const e = g.eventi.find(z => z.id === el.dataset.id); if (!e) return;
         if (e.tipo === 'extra') {
+          const nn = v('ed-n'); if (nn != null) e.n = Math.max(0.5, nn);
           const pz = v('ed-pz'), gr = v('ed-g'), k = v('ed-k'), pr = v('ed-p');
           if (pz != null) e.pz = Math.max(0.5, pz); else if (gr != null) { e.g = Math.max(1, Math.round(gr)); delete e.n; delete e.u; delete e.porz; delete e.pz; }
           const a = S.A[e.alimento], t = macroVoci([e]), gg = grammi(e);
@@ -390,6 +395,8 @@ export function azioneOggi(act, el) {
       else { aggiungi({ tipo: 'extra', alimento: id, ...(pz ? { pz: q } : { g: q, porz: 'normale' }) }); $('oq').value = ''; rinfresca(); }
       toast(`${nome}: aggiunto, lo ritrovi tra i tuoi`); return true; }
     case 'o-porz': modifica(g => { const e = g.eventi.find(x => x.id === el.dataset.id); if (!e) return; const a = S.A[e.alimento]; e.porz = el.dataset.v; e.g = Math.round((a.porzione_g || 100) * FATT[e.porz]); }); rinfresca(); return true;
+    case 'o-n': modifica(g => { const e = g.eventi.find(x => x.id === el.dataset.id); if (e) e.n = Math.max(0.5, (e.n || 1) + Number(el.dataset.n) * ((e.n || 1) <= 1 && Number(el.dataset.n) < 0 ? 0.5 : 1)); if (e && e.n > 1 && e.n % 1) e.n = Math.round(e.n); }); rinfresca(); return true;
+    case 'o-u': modifica(g => { const e = g.eventi.find(x => x.id === el.dataset.id); const a = e && S.A[e.alimento]; if (!a || !a.misure) return; const um = Object.keys(a.misure); e.u = um[(um.indexOf(e.u) + 1) % um.length]; }); rinfresca(); return true;
     case 'o-pz': modifica(g => { const e = g.eventi.find(x => x.id === el.dataset.id); if (e) e.pz = Math.max(1, (e.pz || 1) + Number(el.dataset.n)); }); rinfresca(); return true;
     case 'o-del': modifica(g => { if (el.dataset.id === 'mensa') { g.pranzo = null; return; } g.eventi = g.eventi.filter(e => e.id !== el.dataset.id); g.rimossi = [...(g.rimossi || []), el.dataset.id]; }); rinfresca(); return true;
     case 'o-claude': { const n = $('oq').value.trim() || ($('n-nome') ? $('n-nome').value.trim() : '');
@@ -432,5 +439,5 @@ document.addEventListener('input', e => {
   const t = e.target;
   if (t.id === 'oq') { NF = null; rinfresca(); }
   else if (t.id === 'vq') { NF = null; disegnaNF(); }
-  else if (t.id === 'ed-g' || t.id === 'ed-pz') { const b = t.closest('.oed'); if (b && b.dataset.q) { const r = num(t.value) / num(b.dataset.q); if (r > 0) { $('ed-k').value = Math.round(num(b.dataset.k) * r); $('ed-p').value = Math.round(num(b.dataset.p) * r); } } }
+  else if (t.id === 'ed-g' || t.id === 'ed-pz' || t.id === 'ed-n') { const b = t.closest('.oed'); if (b && b.dataset.q) { const r = num(t.value) / num(b.dataset.q); if (r > 0) { $('ed-k').value = Math.round(num(b.dataset.k) * r); $('ed-p').value = Math.round(num(b.dataset.p) * r); } } }
 });
