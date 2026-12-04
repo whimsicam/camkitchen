@@ -111,6 +111,14 @@
    "pasto": "cena",
    "alimento": "tonno-naturale",
    "pz": 1
+  },
+  {
+   "id": "mx9hmmktnzqs",
+   "t": "2026-12-04T22:20:31+01:00",
+   "tipo": "extra",
+   "alimento": "u-cubetto-di-cioccolato",
+   "pz": 1,
+   "pasto": "cena"
   }
  ],
  "rimossi": []
