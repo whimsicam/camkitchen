@@ -1,0 +1,34 @@
+{
+ "data": "2026-12-04",
+ "giornata": {
+  "colazione": {
+   "voci": [
+    {
+     "alimento": "te",
+     "pz": 1
+    },
+    {
+     "alimento": "miele",
+     "n": 1,
+     "u": "cucchiaino"
+    },
+    {
+     "alimento": "nascondini",
+     "pz": 2
+    },
+    {
+     "alimento": "pane-proteico",
+     "pz": 1
+    },
+    {
+     "alimento": "crema-arachidi",
+     "n": 1,
+     "u": "cucchiaio"
+    }
+   ]
+  }
+ },
+ "pranzo": null,
+ "eventi": [],
+ "rimossi": []
+}
