@@ -168,6 +168,32 @@
    "traccia_dispensa": false,
    "utente": true,
    "porzione_g": 295
+  },
+  "u-sugo-datterini-gialli": {
+   "id": "u-sugo-datterini-gialli",
+   "nome": "Sugo ai datterini gialli",
+   "marca": "—",
+   "categoria": "aggiunti",
+   "unita": "g",
+   "per100": {
+    "kcal": 60,
+    "prot": 1.3,
+    "carb": 7,
+    "grassi": 3,
+    "fibre": 1.5
+   },
+   "confezione": {
+    "nome": "vasetto",
+    "g": 300
+   },
+   "alias": [
+    "sugo datterini",
+    "datterini gialli",
+    "sugo giallo"
+   ],
+   "traccia_dispensa": false,
+   "utente": true,
+   "porzione_g": 150
   }
  },
  "piatti": {

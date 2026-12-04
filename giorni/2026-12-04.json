@@ -79,6 +79,30 @@
    "alimento": "olio-evo",
    "n": 0.5,
    "u": "cucchiaio"
+  },
+  {
+   "id": "mx77650kniqi",
+   "t": "2026-12-04T21:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "cena",
+   "alimento": "pasta",
+   "g": 190
+  },
+  {
+   "id": "mx8uxcso9qpy",
+   "t": "2026-12-04T21:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "cena",
+   "alimento": "u-sugo-datterini-gialli",
+   "g": 150
+  },
+  {
+   "id": "mxy50u976bef",
+   "t": "2026-12-04T21:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "cena",
+   "alimento": "tonno-naturale",
+   "pz": 1
   }
  ],
  "rimossi": []
