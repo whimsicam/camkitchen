@@ -171,29 +171,34 @@
   },
   "u-sugo-datterini-gialli": {
    "id": "u-sugo-datterini-gialli",
-   "nome": "Sugo ai datterini gialli",
-   "marca": "—",
+   "nome": "Pesto di pomodoro giallo, ricotta e olive",
+   "marca": "Mutti",
    "categoria": "aggiunti",
    "unita": "g",
    "per100": {
-    "kcal": 60,
-    "prot": 1.3,
-    "carb": 7,
-    "grassi": 3,
-    "fibre": 1.5
+    "kcal": 238,
+    "prot": 2.7,
+    "carb": 8.2,
+    "grassi": 21,
+    "fibre": 2.4,
+    "sale": 2.6,
+    "saturi": 2.7
    },
    "confezione": {
     "nome": "vasetto",
-    "g": 300
+    "g": 180
    },
    "alias": [
     "sugo datterini",
     "datterini gialli",
-    "sugo giallo"
+    "sugo giallo",
+    "pesto giallo",
+    "pomodoro giallo"
    ],
    "traccia_dispensa": false,
    "utente": true,
-   "porzione_g": 150
+   "porzione_g": 90,
+   "fonte": "etichetta"
   }
  },
  "piatti": {
