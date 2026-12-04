@@ -61,6 +61,24 @@
    "pasto": "pranzo",
    "alimento": "kioene-zucca-carote",
    "pz": 4
+  },
+  {
+   "id": "mxvznt7l53ls",
+   "t": "2026-12-04T13:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "pranzo",
+   "alimento": "olio-evo",
+   "n": 0.5,
+   "u": "cucchiaio"
+  },
+  {
+   "id": "mx5amq7mjh0z",
+   "t": "2026-12-04T13:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "pranzo",
+   "alimento": "olio-evo",
+   "n": 0.5,
+   "u": "cucchiaio"
   }
  ],
  "rimossi": []
