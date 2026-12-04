@@ -26,6 +26,14 @@
      "u": "cucchiaio"
     }
    ]
+  },
+  "frutta": {
+   "voci": [
+    {
+     "alimento": "mirtilli",
+     "g": 85
+    }
+   ]
   }
  },
  "pranzo": null,
