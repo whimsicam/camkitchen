@@ -29,6 +29,39 @@
   }
  },
  "pranzo": null,
- "eventi": [],
+ "eventi": [
+  {
+   "id": "mx6exuad5x0o",
+   "t": "2026-12-04T13:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "pranzo",
+   "alimento": "insalata",
+   "g": 100
+  },
+  {
+   "id": "mx34sdhayace",
+   "t": "2026-12-04T13:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "pranzo",
+   "alimento": "pomodorini",
+   "g": 75
+  },
+  {
+   "id": "mxi464zwsr1p",
+   "t": "2026-12-04T13:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "pranzo",
+   "alimento": "mozzarella",
+   "g": 125
+  },
+  {
+   "id": "mxq9otosi43j",
+   "t": "2026-12-04T13:30:00+01:00",
+   "tipo": "extra",
+   "pasto": "pranzo",
+   "alimento": "kioene-zucca-carote",
+   "pz": 4
+  }
+ ],
  "rimossi": []
 }
