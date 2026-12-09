@@ -28,6 +28,14 @@
    "alimento": "lasagne",
    "g": 500,
    "pasto": "pranzo"
+  },
+  {
+   "id": "mx48oyeldwg0",
+   "t": "2026-12-09T13:26:15+01:00",
+   "tipo": "extra",
+   "alimento": "sashimi-salmone",
+   "pz": 5,
+   "pasto": "pranzo"
   }
  ],
  "rimossi": []

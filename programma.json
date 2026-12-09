@@ -326,7 +326,7 @@
   },
   {
    "id": "m-riso",
-   "nome": "riso, vaschetta",
+   "nome": "riso, vaschetta (esse)",
    "pasto": [
     "pranzo"
    ],
@@ -340,7 +340,7 @@
   },
   {
    "id": "m-curry",
-   "nome": "pollo al curry",
+   "nome": "pollo al curry (esse)",
    "pasto": [
     "pranzo"
    ],
@@ -424,7 +424,7 @@
   },
   {
    "id": "m-lasagne",
-   "nome": "lasagne 500 g",
+   "nome": "lasagne 500 g (esse)",
    "pasto": [
     "pranzo"
    ],
