@@ -53,8 +53,7 @@
    "t": "2026-12-10T23:40:18+01:00",
    "tipo": "extra",
    "alimento": "pasta",
-   "g": 180,
-   "porz": "normale",
+   "g": 190,
    "pasto": "cena",
    "solito": "c-pesto"
   },
@@ -75,6 +74,15 @@
    "g": 125,
    "pasto": "cena",
    "solito": "c-mozzarella"
+  },
+  {
+   "id": "mxi54k6xsf54",
+   "t": "2026-12-10T23:40:29+01:00",
+   "tipo": "extra",
+   "alimento": "pomodorini",
+   "g": 100,
+   "pasto": "cena",
+   "solito": "c-pomodorini"
   }
  ],
  "rimossi": []
