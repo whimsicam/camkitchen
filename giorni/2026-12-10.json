@@ -29,6 +29,16 @@
   }
  },
  "pranzo": null,
- "eventi": [],
+ "eventi": [
+  {
+   "id": "mxhos2rnqo6g",
+   "t": "2026-12-10T16:02:52+01:00",
+   "tipo": "extra",
+   "alimento": "u-piadina-montagna",
+   "g": 295,
+   "porz": "normale",
+   "pasto": "pranzo"
+  }
+ ],
  "rimossi": []
 }
