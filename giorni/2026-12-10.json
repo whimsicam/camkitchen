@@ -83,6 +83,14 @@
    "g": 100,
    "pasto": "cena",
    "solito": "c-pomodorini"
+  },
+  {
+   "id": "mxi54zf3453j",
+   "t": "2026-12-10T23:40:48+01:00",
+   "tipo": "extra",
+   "alimento": "u-cubetto-di-cioccolato",
+   "pz": 1,
+   "pasto": "cena"
   }
  ],
  "rimossi": []
