@@ -47,6 +47,15 @@
    "g": 500,
    "pasto": "pranzo",
    "solito": "m-lasagne"
+  },
+  {
+   "id": "mxnilnb32k3k",
+   "t": "2026-12-14T17:56:32+01:00",
+   "tipo": "extra",
+   "alimento": "sashimi-salmone",
+   "pz": 5,
+   "pasto": "pranzo",
+   "solito": "m-sashimi"
   }
  ],
  "rimossi": []
