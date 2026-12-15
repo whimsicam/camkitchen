@@ -20,6 +20,16 @@
   }
  },
  "pranzo": null,
- "eventi": [],
+ "eventi": [
+  {
+   "id": "mxooy35f7hno",
+   "t": "2026-12-15T13:41:56+01:00",
+   "tipo": "extra",
+   "alimento": "riso-basmati-vaschetta",
+   "g": 307,
+   "porz": "normale",
+   "pasto": "pranzo"
+  }
+ ],
  "rimossi": []
 }
