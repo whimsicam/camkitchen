@@ -29,6 +29,15 @@
    "g": 307,
    "porz": "normale",
    "pasto": "pranzo"
+  },
+  {
+   "id": "mxooy7wi4v6c",
+   "t": "2026-12-15T13:42:02+01:00",
+   "tipo": "extra",
+   "alimento": "pollo-curry",
+   "g": 258,
+   "porz": "normale",
+   "pasto": "pranzo"
   }
  ],
  "rimossi": []
