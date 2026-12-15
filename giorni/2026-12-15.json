@@ -25,6 +25,15 @@
      "pz": 1
     }
    ]
+  },
+  "merenda": {
+   "voci": [
+    {
+     "alimento": "bresaola",
+     "n": 0.5,
+     "u": "vaschetta"
+    }
+   ]
   }
  },
  "pranzo": null,
