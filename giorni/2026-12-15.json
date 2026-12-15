@@ -38,6 +38,24 @@
    "g": 258,
    "porz": "normale",
    "pasto": "pranzo"
+  },
+  {
+   "id": "mxooyat1rti8",
+   "t": "2026-12-15T13:42:06+01:00",
+   "tipo": "extra",
+   "alimento": "sashimi-salmone",
+   "pz": 5,
+   "pasto": "pranzo",
+   "solito": "m-sashimi"
+  },
+  {
+   "id": "mxooybl4mjhz",
+   "t": "2026-12-15T13:42:07+01:00",
+   "tipo": "extra",
+   "alimento": "sashimi-salmone",
+   "pz": 5,
+   "pasto": "pranzo",
+   "solito": "m-sashimi"
   }
  ],
  "rimossi": []
