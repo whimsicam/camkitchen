@@ -72,7 +72,6 @@
    "tipo": "extra",
    "alimento": "pasta",
    "g": 180,
-   "porz": "normale",
    "pasto": "cena",
    "solito": "c-pesto"
   },
@@ -84,6 +83,15 @@
    "g": 90,
    "pasto": "cena",
    "solito": "c-pesto"
+  },
+  {
+   "id": "mxoox32vb8zk",
+   "t": "2026-12-15T13:41:09+01:00",
+   "tipo": "extra",
+   "alimento": "mozzarella",
+   "g": 125,
+   "pasto": "cena",
+   "solito": "c-mozzarella"
   }
  ],
  "rimossi": []
