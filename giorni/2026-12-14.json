@@ -65,6 +65,25 @@
    "pz": 5,
    "pasto": "pranzo",
    "solito": "m-sashimi"
+  },
+  {
+   "id": "mxoowxs860y5",
+   "t": "2026-12-15T13:41:02+01:00",
+   "tipo": "extra",
+   "alimento": "pasta",
+   "g": 180,
+   "porz": "normale",
+   "pasto": "cena",
+   "solito": "c-pesto"
+  },
+  {
+   "id": "mxoowxs81sjp",
+   "t": "2026-12-15T13:41:02+01:00",
+   "tipo": "extra",
+   "alimento": "pesto-verde-mutti",
+   "g": 90,
+   "pasto": "cena",
+   "solito": "c-pesto"
   }
  ],
  "rimossi": []
