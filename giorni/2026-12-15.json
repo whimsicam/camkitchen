@@ -17,6 +17,14 @@
      "pz": 3
     }
    ]
+  },
+  "spuntino": {
+   "voci": [
+    {
+     "alimento": "barretta-proteica",
+     "pz": 1
+    }
+   ]
   }
  },
  "pranzo": null,
@@ -47,16 +55,9 @@
    "pz": 5,
    "pasto": "pranzo",
    "solito": "m-sashimi"
-  },
-  {
-   "id": "mxooybl4mjhz",
-   "t": "2026-12-15T13:42:07+01:00",
-   "tipo": "extra",
-   "alimento": "sashimi-salmone",
-   "pz": 5,
-   "pasto": "pranzo",
-   "solito": "m-sashimi"
   }
  ],
- "rimossi": []
+ "rimossi": [
+  "mxooybl4mjhz"
+ ]
 }
