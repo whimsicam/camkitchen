@@ -18,7 +18,16 @@
     }
    ]
   },
-  "spuntino": "fatto"
+  "spuntino": "fatto",
+  "merenda": {
+   "voci": [
+    {
+     "alimento": "mandorle",
+     "n": 21,
+     "u": "mandorla"
+    }
+   ]
+  }
  },
  "pranzo": null,
  "eventi": [
@@ -30,6 +39,15 @@
    "g": 380,
    "pasto": "pranzo",
    "solito": "m-cannelloni-ricotta"
+  },
+  {
+   "id": "mxqe3siaitn3",
+   "t": "2026-12-16T18:13:59+01:00",
+   "tipo": "extra",
+   "alimento": "u-nighiri-di-salmone",
+   "g": 85,
+   "pasto": "pranzo",
+   "solito": "m-nigiri"
   }
  ],
  "rimossi": []
