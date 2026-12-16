@@ -21,6 +21,16 @@
   "spuntino": "fatto"
  },
  "pranzo": null,
- "eventi": [],
+ "eventi": [
+  {
+   "id": "mxqe3qpu0k55",
+   "t": "2026-12-16T18:13:56+01:00",
+   "tipo": "extra",
+   "alimento": "cannelloni-ricotta-spinaci",
+   "g": 380,
+   "pasto": "pranzo",
+   "solito": "m-cannelloni-ricotta"
+  }
+ ],
  "rimossi": []
 }
