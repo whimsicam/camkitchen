@@ -199,6 +199,37 @@
    "utente": true,
    "porzione_g": 90,
    "fonte": "etichetta"
+  },
+  "kioene-zucca-carote": {
+   "id": "kioene-zucca-carote",
+   "nome": "Mini burger zucca e carote",
+   "marca": "Kioene",
+   "categoria": "vegetale",
+   "unita": "pz",
+   "per100": {
+    "kcal": 238,
+    "prot": 10,
+    "carb": 16,
+    "grassi": 14,
+    "fibre": 3.7,
+    "sale": 1.3,
+    "saturi": 1.5
+   },
+   "confezione": {
+    "nome": "confezione",
+    "pz": 4,
+    "g_pz": 50
+   },
+   "alias": [
+    "kioene",
+    "burger vegetali",
+    "mini burger"
+   ],
+   "frutta_verdura": false,
+   "fresco_giorni": null,
+   "fonte": "etichetta",
+   "utente": true,
+   "ritocco": true
   }
  },
  "piatti": {
